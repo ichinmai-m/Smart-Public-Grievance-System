@@ -1,0 +1,11 @@
+node_modules/
+backend/venv/
+backend/__pycache__/
+*.env
+.env
+dist/
+build/
+.DS_Store
+# Local database and uploaded files
+backend/instance/
+backend/uploads/*
