@@ -1,6 +1,6 @@
 # 🏛️ Smart Public Grievance System
 
-A web-based civic grievance management platform that connects citizens, municipal workers, and administrators through a centralized system. It allows citizens to report public issues, workers to manage assigned complaintsand administrators to monitor and coordinate complaint resolution.
+A web-based civic grievance management platform that connects citizens, municipal workers, and administrators through a centralized system. It allows citizens to report public issues, workers to manage assigned complaints and administrators to monitor and coordinate complaint resolution.
 
 ## ✨ Key Features
 
